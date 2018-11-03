@@ -1,5 +1,5 @@
 # :gear: Config.json
-Config.json file can be found under `../config/TwitchSpawn/config.json` path. It is a JSON format file used by TwitchSpawn to read your credentials and reward choices. It is compounded by several [token](https://github.com/iGoodie/TwitchSpawn/wiki/_new#fleur_de_lis-tokens) strings, [nickname strings](https://github.com/iGoodie/TwitchSpawn/wiki/_new#fleur_de_lis-streamer-and-moderator-nicknames) and [reward arrays](https://github.com/iGoodie/TwitchSpawn/wiki/_new#fleur_de_lis-rewards-object);
+Config.json file can be found under `../config/TwitchSpawn/config.json` path. It is a JSON format file used by TwitchSpawn to read your credentials and reward choices. It is compounded by several [token](#fleur_de_lis-tokens) strings, [nickname strings](#fleur_de_lis-streamer-and-moderator-nicknames) and [reward arrays](#fleur_de_lis-rewards-object);
 ```json
 {
   "access_token": "<YOUR ACCESS_TOKEN HERE>",
@@ -46,8 +46,11 @@ Rewards object contains a few arrays as its fields. Every field of `rewards` obj
     "sub_rewards": [...],
 ```
 
+While evaluating the reward for an event, received amount (can be bits, subs months or donation amount) will be compared with the minimum values starting from the last element inside the rewards array. Then TwitchSpawn will spawn a random item selected from `items` array inside the rewards array.
+> *Note That:* Putting reward entries in an ascending order is the most efficient way, since TwitchSpawn starts comparing with minimum value starting from the very last element.
+
 ### Bit Rewards
-"Bit rewards" is an object array, which contains reward entries. It should be placed under `rewards` object! When evaluating the 
+"Bit rewards" is an object array, which contains reward entries. It should be placed under `rewards` object!
 ```json
 ... (inside bit_rewards array of course)
       {
@@ -58,7 +61,40 @@ Rewards object contains a few arrays as its fields. Every field of `rewards` obj
         ]
       }
 ```
+> *Note That:* You can insert as many entries as you desire under `bit_rewards` array separated by a comma (<kbd>,</kbd>).
+
+* `minimum_bit` represents the minimum required bit amount in order for this entry to be selected by the selector.
+* `items` array contains the item names to be randomly selected from it and spawned. Above example has the meaning of having %50 chance of spawning `minecraft:stick` item on minimum 0 bits donations
 
 ### Donation Rewards
+"Donation rewards" is an object array, which contains reward entries. It should be placed under `rewards` object!
+```json
+... (inside donation_rewards array of course)
+      {
+        "minimum_amount": 15,
+        "items": [
+          "minecraft:stick",
+          "minecraft:apple"
+        ]
+      }
+```
+> *Note That:* You can insert as many entries as you desire under `donation_rewards` array separated by a comma (<kbd>,</kbd>).
+
+* `minimum_amount` represents the minimum required amount (Currency determined by Streamlabs) in order for this entry to be selected by the selector.
+* `items` array contains the item names to be randomly selected from it and spawned. Above example has the meaning of having %50 chance of spawning `minecraft:apple` item on minimum 15 Units (Again, unit is determined by Streamlabs) donations.
 
 ### Subscription Rewards
+"Subscription rewards" is an object array, which contains reward entries. It should be placed under `rewards` object!
+```json
+... (inside sub_rewards array of course)
+      {
+        "minimum_months": 10,
+        "items": [
+          "minecraft:diamond_block"
+        ]
+      }
+```
+> *Note That:* You can insert as many entries as you desire under `sub_rewards` array separated by a comma (<kbd>,</kbd>).
+
+* `minimum_months` represents the minimum required amount of months in order for this entry to be selected by the selector.
+* `items` array contains the item names to be randomly selected from it and spawned. Above example has the meaning of having %100 chance of spawning `minecraft:diamond_block` item on minimum 10 months subscription.
