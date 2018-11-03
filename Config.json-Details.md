@@ -14,6 +14,7 @@ Config.json file can be found under `../config/TwitchSpawn/config.json` path. It
   }
 }
 ```
+> *Note That:* You can edit/verify/create your JSON files using online JSON editors as well. Examplar JSON editor: https://jsoneditoronline.org/
 
 ## :fleur_de_lis: Tokens
 There are 2 tokens that are used by TwitchSpawn: access token and stream api token. These credentials are unique to Streamlabs users. You can gather your tokens by logging into your Streamlabs account and doing the following;
