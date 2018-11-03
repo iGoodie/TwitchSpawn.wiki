@@ -1,4 +1,3 @@
-# :gear: Config.json
 Config.json file can be found under `../config/TwitchSpawn/config.json` path. It is a JSON format file used by TwitchSpawn to read your credentials and reward choices. It is compounded by several [token](#fleur_de_lis-tokens) strings, [nickname strings](#fleur_de_lis-streamer-and-moderator-nicknames) and [reward arrays](#fleur_de_lis-rewards-object);
 ```json
 {
