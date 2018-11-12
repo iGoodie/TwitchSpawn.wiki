@@ -15,8 +15,10 @@
 > *Note That:* You can edit/verify/create your JSON files using online JSON editors as well. Examplar JSON editor: https://jsoneditoronline.org/
 
 ## :fleur_de_lis:Expressions
-| expression | description | examplar format | examplar evaluation |
-|----|----|----|----|
-| `${actor}` | Nickname of  | ${actor} donated you! | Neeta donated you! |
-| `${streamer}` | a |
-| `${streamer}` | a |
+| expression | description | exemplar format | exemplar evaluation |
+|----|---|----|----|
+| `${actor}` | Nickname of the actor of the event | ${actor} donated you! | Neeta donated you! |
+| `${streamer}` | Nickname of the streamer | ${actor} followed ${streamer}! | Neeta followed iGoodie! |
+| `${amount}` | Amount contained within the event. For e.g, it means donated amount for donation event. Remember that, some events like "following" don't have an amount parameter, so they won't be evaluated. | ${actor} donated ${amount} USD! | Neeta donated 55.5 USD! |
+| `${amount_i}` | Same as `${amount}`, but truncated version of it. For e.g `1.5` value will be truncated into `1`. | ${actor} is a sub for ${amount_i} month(s)! | Neeta is a sub for 5 month(s)! |
+| `${item}` | Localized name of rewarded item for received event. | ${actor} rewarded you with ${item} | Neeta rewarded you with Diamond Block! |
