@@ -1,4 +1,4 @@
-Config.json file can be found under `../config/TwitchSpawn/config.json` path. It is a JSON format file used by TwitchSpawn to read your credentials and reward choices. It is compounded by several [token](#fleur_de_lis-tokens) strings, [nickname strings](#fleur_de_lis-streamer-and-moderator-nicknames) and [reward arrays](#fleur_de_lis-rewards-object);
+`config.json` file can be found under `../config/TwitchSpawn/config.json` path. It is a JSON format file used by TwitchSpawn to read your credentials and reward choices. It is compounded by several [token](#fleur_de_lis-tokens) strings, [nickname strings](#fleur_de_lis-streamer-and-moderator-nicknames) and [reward arrays](#fleur_de_lis-rewards-object);
 ```json
 {
   "access_token": "<YOUR ACCESS_TOKEN HERE>",
@@ -7,9 +7,11 @@ Config.json file can be found under `../config/TwitchSpawn/config.json` path. It
   "streamer_twitch_nick": "<YOUR TWITCH NICK HERE>",
   "moderator_mc_nicks": [ "TestNick1", "ModNick2" ],
   "rewards": {
-    "bit_rewards": [],
-    "donation_rewards": [],
-    "sub_rewards": []
+    "follow_rewards": [...],
+    "host_rewards": [...],
+    "bit_rewards": [...],
+    "donation_rewards": [...],
+    "sub_rewards": [...]
   }
 }
 ```
@@ -41,9 +43,12 @@ Rewards object contains a few arrays as its fields. Every field of `rewards` obj
 ```json
 ...
   "rewards": {
+    "follow_rewards": [...],
+    "host_rewards": [...],
     "bit_rewards": [...],
     "donation_rewards": [...],
-    "sub_rewards": [...],
+    "sub_rewards": [...]
+  }
 ```
 
 While evaluating the reward for an event, received amount (can be bits, subs months or donation amount) will be compared with the minimum values starting from the last element inside the rewards array. Then TwitchSpawn will spawn a random item selected from `items` array inside the rewards array.
