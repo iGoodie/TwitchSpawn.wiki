@@ -12,7 +12,7 @@
   "host": {...}
 }
 ```
-> *Note That:* You can edit/verify/create your JSON files using online JSON editors as well. Examplar JSON editor: https://jsoneditoronline.org/
+> *Note That:* You can edit/verify/create your JSON files using online JSON editors as well. Exemplar JSON editor: https://jsoneditoronline.org/
 
 ## :fleur_de_lis:Expressions
 | expression | description | exemplar format | exemplar evaluation |
