@@ -36,9 +36,9 @@ Since the streamer has 2 nicks available - their Minecraft nickname and Twitch n
   "streamer_twitch_nick": "iGoodiex",
 ```
 
-> *Note That:* Only streamers and moderators can use `/twitchspawn` commands. The streamer user which can use the command is determined with `streamer_mc_nick` field by TwitchSpawn.
+> *Note That:* Only streamers and moderators can use `/twitchspawn` [command](https://github.com/iGoodie/TwitchSpawn/wiki/In-game-Commands)s. The streamer user which can use the [command](https://github.com/iGoodie/TwitchSpawn/wiki/In-game-Commands) is determined with `streamer_mc_nick` field by TwitchSpawn.
 
-Lets say that streamer also wants their precious moderators to be able to use `/twitchspawn` commands as well. Then they have to fill desired moderator minecraft nicks in the `moderator_mc_nicks` string array. Examplar moderator nicknames:
+Lets say that streamer also wants their precious moderators to be able to use `/twitchspawn` [command](https://github.com/iGoodie/TwitchSpawn/wiki/In-game-Commands)s as well. Then they have to fill desired moderator minecraft nicks in the `moderator_mc_nicks` string array. Examplar moderator nicknames:
 ```json
 ...
   "moderator_mc_nicks": [ "Redowar", "pomapi", "Neeta" ]
