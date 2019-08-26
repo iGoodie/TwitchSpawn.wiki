@@ -1,3 +1,7 @@
+**❗ This wiki describes TwitchSpawn only for Minecraft 1.12.x**
+
+**❗ This wiki will be moved to Gitbook with a planned future TSL migration update**
+
 **❗ User Manual for 1.14.x migrated to: https://igoodie.gitbook.io/twitchspawn/**
 
 ## Goal and Scope of TwitchSpawn
