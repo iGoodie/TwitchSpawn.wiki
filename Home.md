@@ -1,6 +1,6 @@
 *This Github Wiki is **NOT** being used anymore.*
 
-*Instead, we use **Gitbook** to host our User manual!*
+*Instead, we use **Gitbook** to host our **User manual**!*
 
 You can access manual for:
 * Minecraft 1.14.x on https://igoodie.gitbook.io/twitchspawn/
