@@ -1,6 +1,6 @@
 ### Quick Links
 
-* Make a quick start by reading [this page](https://github.com/iGoodie/TwitchSpawn/wiki)
-* You can find detailed info about `config.json` by [clicking here](https://github.com/iGoodie/TwitchSpawn/wiki/Config.json-Details)
-* You can also find detailed info about customizing action texts via `custom_text.json` by [clicking here](https://github.com/iGoodie/TwitchSpawn/wiki/Custom_text.json-Details)
-* You're a command master? Check [commands wiki](https://github.com/iGoodie/TwitchSpawn/wiki/In-game-Commands) out!
+* Make a quick start by reading [this page](https://igoodie.gitbook.io/twitchspawn/basics/getting-started)
+* Check configurations reference on [this page](https://igoodie.gitbook.io/twitchspawn/reference/configurations)
+* Learn about **T**witch**S**pawn **L**anguage on [this page](https://igoodie.gitbook.io/twitchspawn/twitchspawn-language/tsl-basics)
+* Learn about the commands on [this page](https://igoodie.gitbook.io/twitchspawn/reference/commands)
